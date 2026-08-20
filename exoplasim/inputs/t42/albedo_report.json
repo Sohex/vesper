@@ -12,7 +12,7 @@
   ],
   "forest_fraction_value": 0.5,
   "vegetation": null,
-  "forest_fraction_land_mean": 0.3631939003928733,
+  "forest_fraction_land_mean": 0.3519747482195737,
   "lithology_albedo_overrides": {
     "playa_clastic": {
       "rock_id": 19,
@@ -29,8 +29,8 @@
       0.075,
       0.225
     ],
-    "band1_land_mean": 0.12534794940449348,
-    "band2_land_mean": 0.23430611952235547
+    "band1_land_mean": 0.10108830579339817,
+    "band2_land_mean": 0.20668073025927025
   },
   "barren_rock_classes": [
     "evaporite",
@@ -38,17 +38,37 @@
   ],
   "forest_note": "dforest blends snow albedo between forested and unforested endpoints, so it has to agree with the background albedo assumption. ExoPlaSim's default is a uniform 0.5.",
   "land_mean_bare_rock": 0.24750575431058977,
-  "land_mean_written": 0.19072285147521065,
+  "land_mean_written": 0.16444376047292142,
   "endmembers": {
     "note": "land-mean albedo of the two surface endmembers, on the overridden rock table and before lakes. Their difference is what the biosphere is worth; pair only these two.",
     "bare_rock": 0.25705348383945864,
     "vegetated": 0.19005819710599423
   },
-  "lakes": null,
-  "derived_evaporite": null,
+  "lakes": {
+    "source": "hydrography/data/precarve-craton/surface_water.nc",
+    "terrain_hash": "e931b0d9947a232210a3cc11ba82003b5da15765d86e87956bc44c220932760e",
+    "lake_regions": 116721,
+    "lake_fraction_of_land": 0.11055003352942622,
+    "water_albedo": 0.06,
+    "land_mean_albedo_before": 0.182223,
+    "land_mean_albedo_after": 0.164488,
+    "delta": -0.017735
+  },
+  "derived_evaporite": {
+    "method": "salt crust = regions whose solved lake depth is at or below the local annual evaporation depth, so they dry within one orbit",
+    "climatology": "exoplasim/analysis/climatology/bootstrap_regular_climatology.nc",
+    "orbital_year_seconds": 15794043.122719022,
+    "geometric_salt_fraction_of_land": 0.02848697775030445,
+    "derived_salt_fraction_of_land": 0.003402726687921927,
+    "salt_albedo": 0.5,
+    "playa_albedo": 0.19,
+    "land_mean_albedo_before": 0.190058,
+    "land_mean_albedo_after": 0.182223,
+    "delta": -0.007835
+  },
   "exoplasim_default_albland": 0.22,
-  "land_min": 0.16499999999999984,
-  "land_max": 0.43094694507988146,
+  "land_min": 0.059999999999999956,
+  "land_max": 0.2300000000000001,
   "files": [
     "/home/cfutro/docs/world/exoplasim/inputs/t42/orogen_T42_surf_0174.sra",
     "/home/cfutro/docs/world/exoplasim/inputs/t42/orogen_T42_surf_0175.sra",
@@ -122,8 +142,8 @@
       "physics_filter": "gp|exp|sp",
       "output_type": ".nc",
       "uniform_land_surface": true,
-      "energy_diagnostics": true,
-      "energy_diagnostics_3d": true,
+      "energy_diagnostics": false,
+      "energy_diagnostics_3d": false,
       "ozone_scale": 0.794,
       "ozone_uv_weight": 0.335,
       "ozone_visible_weight": 0.914,
@@ -173,6 +193,6 @@
       "alignment_recurrence_earth_years": 314
     }
   },
-  "config_sha256": "58482f166f88ca9a7f3330c780d885e256b7377b03cfd4c4331482d1609c9189",
-  "git_commit": "ab00d044ff8569383e75969e3fae94db03a08813"
+  "config_sha256": "1b4a059ee90218a868ff0ad8b0dd70f9a5460599b4c06b9c30cd623a7d55e6cd",
+  "git_commit": "f55848721bd096bdbd798c7f19ee52d0d429c0aa"
 }
