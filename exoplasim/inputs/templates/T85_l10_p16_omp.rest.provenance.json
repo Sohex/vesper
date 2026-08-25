@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "kind": "restart_template",
+  "generated": "2026-08-25T03:54:23.758049+00:00",
+  "generator": "exoplasim/scripts/build_restart_template.py",
+  "generator_sha256": "2b42dddc10ccf3c18b7f24a0e8dfb31d3d9731af67da36d51b6efc3a9d6e238f",
+  "schema_sha256": "817434e7ed100b214cba68f3287167ba2f2a5137a62060ffd2b5c5f98d2f01c2",
+  "output": {
+    "path": "/home/cfutro/docs/world/exoplasim/inputs/templates/T85_l10_p16_omp.rest",
+    "sha256": "83df1de3857604b6785d5a61f3cf94f9d91aca1125f44895bdc5eb4727e69569"
+  },
+  "cut_from": {
+    "run_dir": "exoplasim/runs/run_41485bece9c8",
+    "run_id": "run_41485bece9c8",
+    "restart": "exoplasim/runs/run_41485bece9c8/MOST_REST.00000",
+    "restart_sha256": "0cfd50f13aa5e6a9dd1c3d755ba5e36aa29ad6edc7c7c8a6685af6705e3d6f79",
+    "completed_orbits": 1,
+    "status": "smoke_complete"
+  },
+  "executable": {
+    "path": "/home/cfutro/docs/world/exoplasim/runs/run_41485bece9c8/most_plasim_t85_l10_p16_omp.x",
+    "sha256": "db98d86705ab59ea68a8b0d0e2b731c541dc877167581f37a059a3ed3c0d1fde",
+    "note": "Built precision is not encoded in the filename. If model.precision_bytes changes, pass recompile=True or remove the binary, or the old one is silently reused."
+  },
+  "physical": {
+    "resolution": "T85",
+    "layers": 10,
+    "ranks": 16,
+    "parmode": "omp",
+    "precision_bytes": 8,
+    "flux_ratio": 0.945,
+    "co2_ppm": 450.0,
+    "ch4_ppmv": 1.6,
+    "n2o_ppmv": 0.3,
+    "rotation_hours": 30.0,
+    "obliquity_degrees": 32.0,
+    "eccentricity": 0.02,
+    "glaciers": true,
+    "stellar_spectrum": "k25v",
+    "geography": "b4308aca"
+  },
+  "source_build": "precarve-craton-10m",
+  "config_sha256": "8fab85fd86a59a8aff7bbed473d8513e580f5dcb3131fd261ac4080833393bcb",
+  "surface_field_sha256": {
+    "129": "eb92cb51c022699b9f9be1407b9b7df45309680c1fb68321e19ebc46f6e8c1fa",
+    "172": "b4a7adc51aa5f457bafdbe90dc7cbba628d511522b1246b5dc681916836be6ce",
+    "173": "284c6b673166282d23aeab456a8eb3f759be5f7cfc746dd7dc0a531aad0d371a",
+    "174": "295808b3bab139a89652005eb4dd57e8ba3c58946c6f50ba8477c3db83160b2a",
+    "175": "899d879f2d1b3e04613f835a1c0c493d448168aab48f867b3afec1a1e10bac96",
+    "176": "61713e0142cd74d9c0324d8a950710cd6113957076a9423d0b191c1c01f8c343",
+    "212": "109f73fab8e46280efa8bef2ca728b525fd3964a6f213a8797091f7c8120fab2"
+  },
+  "surface_fields": {
+    "from_file": [
+      129,
+      172,
+      173,
+      174,
+      175,
+      176,
+      212
+    ],
+    "unexpected_extra_files": [],
+    "uniform_defaults_declared": true,
+    "uniform_values": {
+      "dz0clim_roughness_m": 2.0,
+      "dwmax_field_capacity_m": "wsmax (Earth value)",
+      "dalbcl_background_albedo": 0.22,
+      "dforest_fraction": 0.5,
+      "dglac_glacier_mask": 0.0
+    },
+    "note": "Fields absent from the run directory are preset to uniform namelist values by landmod and never read from file."
+  },
+  "template": {
+    "geometry": "T85",
+    "real_bytes": 8,
+    "records": 199,
+    "nesp": 7488,
+    "nseedlen": 8,
+    "unknown_records": [],
+    "accumulators_clean": 113,
+    "accumulators_dirty": [],
+    "accumulators_the_model_never_resets": [
+      "asndch"
+    ]
+  },
+  "note": "A clean accumulation window on the target executable's own record set and static surface. The prognostic and derived records are the donor run's and are overwritten or flagged by convert_restart.py; this is not a cold start."
+}

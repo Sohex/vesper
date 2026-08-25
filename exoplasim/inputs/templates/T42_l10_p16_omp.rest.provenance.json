@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
   "kind": "restart_template",
-  "generated": "2026-08-24T15:08:07.039461+00:00",
+  "generated": "2026-08-24T23:43:14.680143+00:00",
   "generator": "exoplasim/scripts/build_restart_template.py",
   "generator_sha256": "2b42dddc10ccf3c18b7f24a0e8dfb31d3d9731af67da36d51b6efc3a9d6e238f",
-  "schema_sha256": "92003fbc0ee33da291912cfe6d1aef4ae6f150a4a67948f08661495d00bd6624",
+  "schema_sha256": "817434e7ed100b214cba68f3287167ba2f2a5137a62060ffd2b5c5f98d2f01c2",
   "output": {
     "path": "/home/cfutro/docs/world/exoplasim/inputs/templates/T42_l10_p16_omp.rest",
-    "sha256": "7a5ca48e5092ce8ae9d4f86a4b73664795b54032fb70a49c017b4f22eed8c76a"
+    "sha256": "975f7a0b98efc7ae903497eaf03ddf1f5cea64946230376e8aa45eba8ba6ff59"
   },
   "cut_from": {
-    "run_dir": "exoplasim/runs/run_8102b89a08ac",
-    "run_id": "run_8102b89a08ac",
-    "restart": "exoplasim/runs/run_8102b89a08ac/plasim_restart",
-    "restart_sha256": "148d2ca9e7a50fa8b84862577b533fdad151c744c2ebd829f0b7a78464d375a9",
-    "completed_orbits": 1,
-    "status": "smoke_complete"
+    "run_dir": "exoplasim/runs/run_4fe5e6050df5",
+    "run_id": "run_4fe5e6050df5",
+    "restart": "exoplasim/runs/run_4fe5e6050df5/MOST_REST.00000",
+    "restart_sha256": "afba9effff8d381dd621357625334936cf81032c8598c61504af0c1c41cf74be",
+    "completed_orbits": 85,
+    "status": "equilibrated_for_worldbuilding"
   },
   "executable": {
-    "path": "/home/cfutro/docs/world/exoplasim/runs/run_8102b89a08ac/most_plasim_t42_l10_p16_omp.x",
-    "sha256": "eae6b0e89357df58333de865860ca0e30c749b417fac0d7a4942a388e73d0f65",
+    "path": "/home/cfutro/docs/world/exoplasim/runs/run_4fe5e6050df5/most_plasim_t42_l10_p16_omp.x",
+    "sha256": "68ad59e5cecb6889858f7a4583669b6a61c1bc1acbd493ee068f1325506c016a",
     "note": "Built precision is not encoded in the filename. If model.precision_bytes changes, pass recompile=True or remove the binary, or the old one is silently reused."
   },
   "physical": {
@@ -40,7 +40,7 @@
     "geography": "758a69e1"
   },
   "source_build": "precarve-craton-10m",
-  "config_sha256": "a831e9b0e1b4436824f771dfdbc2a840bcd328f48b9e03f2d902249b33572906",
+  "config_sha256": "aafb53e4e132b133a2e4060804a81a777576f598d2bf18af46ec16b62bf56552",
   "surface_field_sha256": {
     "129": "2306c0ec722f81da0a1f669b94dd55186f5d75b70279050ee55d8f55c61d84c7",
     "172": "a69ceb4de85ee6c260e66a3a53f665321104cfca87ae4376c163a65773332027",
