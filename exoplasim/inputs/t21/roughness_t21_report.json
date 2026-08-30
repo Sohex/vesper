@@ -1,5 +1,5 @@
 {
-  "generated": "2026-08-28T00:19:03+00:00",
+  "generated": "2026-08-28T14:24:50+00:00",
   "code": 173,
   "field": "dz0clim, total aerodynamic roughness length, metres",
   "terrain_hash": "f496ae9fd749da592cd2f0d588f44819fcee488922e249b09b91f9310ddfc3ec",
@@ -13,14 +13,14 @@
   "anchor": {
     "arm": "derived",
     "target_land_mean_m": null,
-    "unrescaled_land_mean_m": 0.48804,
+    "unrescaled_land_mean_m": 0.48042,
     "unrescaled_ce_bracket": [
-      0.005253,
-      0.005523
+      0.005223,
+      0.005491
     ],
     "written_ce_bracket": [
-      0.005368,
-      0.005647
+      0.005338,
+      0.005615
     ],
     "earth_reference": {
       "rung": "T21",
@@ -40,7 +40,7 @@
       "land_max_m": 46.8217,
       "namelist_fallback_m": 2.0
     },
-    "cover_roughness_ratio_to_earth": 1.5433,
+    "cover_roughness_ratio_to_earth": 1.5191,
     "note": "the derived land mean is what this world's own subgrid slope gives through WM93 Eq (33) and Beljaars Eq (6); the Earth reference beside it is the effective land roughness of PlaSim's own boundary dataset, code 173 reduced over its land in ce, and is a COMPARISON rather than a target. The namelist fallback dz0land is reported inside earth_reference and is a rounding of that reference."
   },
   "derived_orographic": {
@@ -51,10 +51,10 @@
       "Mason (1988), 10.1002/qj.49711448007",
       "Lettau (1969), 10.1175/1520-0450(1969)008<0828:NOARPE>2.0.CO;2"
     ],
-    "land_mean_m": 0.51797,
+    "land_mean_m": 0.5102,
     "ce_bracket": [
-      0.005368,
-      0.005647
+      0.005338,
+      0.005615
     ],
     "written": true,
     "shape_factor_beta": 1.0,
@@ -67,8 +67,8 @@
           4.0
         ],
         "land_mean_m": [
-          0.51495,
-          0.52135
+          0.50719,
+          0.51356
         ]
       },
       "closure": {
@@ -81,8 +81,8 @@
           5.9
         ],
         "land_mean_m": [
-          0.50533,
-          0.51797
+          0.49761,
+          0.5102
         ]
       }
     },
@@ -92,12 +92,12 @@
       "max": 0.027515835231941635
     },
     "form_drag_over_skin_friction": {
-      "median": 0.00785297914326152,
-      "p95": 0.09801115175493394,
-      "max": 0.6591191926612415
+      "median": 0.007852929224563755,
+      "p95": 0.09801214064025851,
+      "max": 0.6591191926612416
     },
-    "shear_parameter_alpha_median": 12.04,
-    "pressure_scale_height_m_median": 1731.6,
+    "shear_parameter_alpha_median": 12.042,
+    "pressure_scale_height_m_median": 1731.0,
     "mesh_spacing_m": 9848.7,
     "capped_land_area_fraction": 0.0,
     "above_scale_separation": {
@@ -121,7 +121,7 @@
     "lettau_cross_check": {
       "relation": "Lettau (1969) Eq (1), z0 = 0.5 h* s/S, one mesh region as one roughness element",
       "orographic_land_mean_m": 2.76343,
-      "ratio_to_wm93_enhancement": 92.337
+      "ratio_to_wm93_enhancement": 92.792
     },
     "terrain_information_floor_note": "the derived value is what this world's terrain supports. Orogen's measured terrain-information floor is near 20 km and Beljaars' turbulent orographic form drag lives below 5 km, so the band that dominates slope variance on Earth is absent here rather than unmeasured."
   },
@@ -141,17 +141,17 @@
     "law": "ce = karman^2 / ln(z_ref / z0)^2",
     "population": "surface_class == land",
     "reference_height_anchor_m": 113.96,
-    "blending_height_m": 29.71,
+    "blending_height_m": 29.558,
     "blending_height_source": "Mason (1988) Eq (14), l_b ln(l_b/z0)^2 = 2 karman^2 L_c with L_c = mesh spacing / 2pi. The average of drag coefficients that reproduces the correct area-mean surface stress is taken at it, not at the lowest model level.",
     "land_mean_m_over_reference_air_bracket": [
-      0.51797,
-      0.51797
+      0.5102,
+      0.5102
     ],
     "jensen_gap_in_ce_relative": {
-      "min": -0.5388721344552778,
-      "median": -0.010749472567470563,
-      "max": 5.011697535582185e-15,
-      "land_area_weighted_mean": -0.0599565508546368
+      "min": -0.8086582638002374,
+      "median": -0.013782731517895599,
+      "max": 5.965752526445559e-15,
+      "land_area_weighted_mean": -0.06597816499516153
     },
     "transfer": {
       "regions_offered": 4328732,
@@ -162,7 +162,7 @@
       "closure_residual_relative": 0.0
     }
   },
-  "land_mean_m": 0.51797,
+  "land_mean_m": 0.5102,
   "land_min_m": 0.003,
   "land_max_m": 3.5809,
   "exchange_coefficient": {
@@ -194,8 +194,8 @@
   "source_config": {
     "schema_version": 1,
     "source_build": "canonical-10m-carve2",
-    "baseline_climatology": null,
-    "bootstrap_climatology": null,
+    "baseline_climatology": "exoplasim/analysis/climatology/baseline_regular_climatology.nc",
+    "bootstrap_climatology": "exoplasim/analysis/climatology/bootstrap_regular_climatology.nc",
     "planet": {
       "radius_earth": 1.2,
       "gravity_m_s2": 12.81,
@@ -286,7 +286,7 @@
       "soil_albedo_moisture": {
         "enabled": true,
         "saturation_at_empty_layer": 0.0,
-        "saturation_at_full_layer": 0.7543,
+        "saturation_at_full_layer": 0.7609,
         "shape_sigma_broadband": 1.0,
         "shape_sigma_band1": 1.0,
         "shape_sigma_band2": 1.0
@@ -397,7 +397,7 @@
       "precip_reevaporation_gamma": "derived",
       "cloud_fraction_subgrid_width": "derived",
       "asymptotic_mixing_length_m": "derived",
-      "land_longwave_emissivity": 0.935,
+      "land_longwave_emissivity": 0.930897,
       "sea_longwave_emissivity": 0.98,
       "ozone_scale": 0.794,
       "ozone_uv_weight": 0.335,
@@ -410,7 +410,7 @@
       ],
       "co2_sw_weight": 1.51,
       "roughness_source": "lithology",
-      "soil_water_source": "uniform",
+      "soil_water_source": "pedology",
       "lake_dwmax_m": 0.2,
       "land_albedo_source": "vegetated",
       "vegetation_albedo": 0.165,
@@ -463,6 +463,6 @@
       "alignment_recurrence_earth_years": 314
     }
   },
-  "config_sha256": "ee67a2b9be8a3fba2a788d5a0418c94bed38417dc32766a53b1175994f038d4e",
-  "git_commit": "ff7d71a418d8abd9f3c60902e898928e69f6ed5c"
+  "config_sha256": "c8639d3f08f21eacf7b794ed6bef772c50e8b474f1ed4e8b34a6503b026abc89",
+  "git_commit": "2896f62efec8bf838181e64345c980ff3215ec65"
 }
