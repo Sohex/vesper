@@ -1,34 +1,75 @@
 {
-  "source_build": "precarve-craton",
-  "terrain_hash": "e931b0d9947a232210a3cc11ba82003b5da15765d86e87956bc44c220932760e",
-  "forcing": "/home/cfutro/docs/world/exoplasim/analysis/climatology/bootstrap_regular_climatology.nc",
-  "forcing_sha256": "227909c0a19e204b88dd081b42bf7671447a5dc781e8ebeacd8e942144df5715",
-  "config_sha256": "fdee90a77e7a78e2ea2b3116dda8b74c961583eb3bade8657a0d6900a84520c4",
+  "source_build": "canonical-10m-carve2",
+  "terrain_hash": "f496ae9fd749da592cd2f0d588f44819fcee488922e249b09b91f9310ddfc3ec",
+  "forcing": "exoplasim/analysis/climatology/bootstrap_regular_climatology.nc",
+  "climatology_stage": "bootstrap",
+  "forcing_sha256": "13ddb89058fe9901588f73482a3b79a726cbecf758d7dd98762cd19a3b417602",
+  "config_sha256": "05f4423825925f52ec582604267971bf9cd8d1f87d0c28e1825b64776d13ad73",
   "sigma": 0.0,
+  "operator_noise": 0.0,
+  "noise_seed": 0,
   "unassigned_policy": "exclude",
+  "evaporation_interval": {
+    "used": "the bin mean of the per-bin Penman",
+    "other_end": "one Penman evaluation on annual-mean air",
+    "why_the_bin_mean_is_used": "the sink is linear in ET_max and nonlinear in the depth, and a steady-state solve holds the depth fixed through the year, so the annual mean of ET_max is the only input the solver can take. The evaporating body is the ground, whose seasonal heat storage is a ground heat flux of a few W/m2 against a net radiation cycle an order larger, so the no-storage end of cv._INTERVAL_BRACKET is the near one rather than a bound",
+    "et_max_land_median_mm_per_year_bin_mean": 481.6571020230013,
+    "et_max_land_median_mm_per_year_annual": 416.45640619448506,
+    "capacity_ratio_bin_over_annual": 1.2351281032837838,
+    "ratio_percentiles": {
+      "5": 0.9969726076481707,
+      "25": 1.0119216814680363,
+      "50": 1.1532309764214168,
+      "75": 2.462253688344087,
+      "95": 10.547668086727175
+    },
+    "land_fraction_bin_below_annual": 0.06392934286638743,
+    "regions_scored": 2478674,
+    "regions_unpinned_by_the_bin_mean": 283014,
+    "regions_unpinned_share_of_recharging_land": 0.09345000688458042,
+    "unpinned_note": "the local balance cannot take the cell's recharge under the annual evaluation and can under the bin mean, so the table leaves the surface. That moves at_surface and the seepage a pinned cell returns, which is a different kind of change from a depth shift",
+    "sign_is_not_one_signed": "Penman is not convex in temperature alone: the Delta/(Delta+gamma) energy weighting saturates and the aerodynamic term is a product of wind with a deficit, so the curvature of the composite changes sign. The bin mean falls BELOW the annual evaluation on the warm cells with the smallest seasonal swing",
+    "depth_shift_m_at_lambda": {
+      "0.5": {
+        "median": 0.07128377384778031,
+        "p95": 1.177952400528461
+      },
+      "1.0": {
+        "median": 0.14256754769556063,
+        "p95": 2.355904801056922
+      },
+      "2.0": {
+        "median": 0.28513509539112125,
+        "p95": 4.711809602113844
+      }
+    },
+    "depth_shift_note": "d = lambda ln(ET_max A / supply) in the local-sink regime, so the shift is lambda ln f exactly. Read it against the lambda bracket in groundwater.yaml, which multiplies the same depth by four"
+  },
   "gravity_m_s2": 12.81,
   "conductivity_vs_earth": 1.3062564688247262,
   "geometry": {
-    "faces": 7499997,
+    "faces": 30000009,
     "voronoi_area_over_sphere": 1.0,
-    "export_cell_area_over_sphere": 1.000680974409125,
+    "export_cell_area_over_sphere": 1.0006854371073761,
     "note": "flux uses the Voronoi area its own faces bound; water volumes use the export's cell_area so the reduction identity against surface_water.py is exact"
   },
   "laplace_beltrami": {
     "criterion": 0.1,
     "relative_rms": {
-      "1": 0.02165422451858263,
-      "2": 0.1081881734670909,
-      "3": 0.12015462041162055,
-      "4": 0.12426941987830004
+      "1": 0.07723551909067441,
+      "2": 0.13145330677633235,
+      "3": 0.1378566312863166,
+      "4": 0.138711308617855
     }
   },
   "closure": {
-    "recharge_m3_s": 1332781.1760872037,
-    "discharge_m3_s": 1332781.1760872034,
-    "seepage_m3_s": 1330704.7694187243,
-    "to_ocean_m3_s": 2076.4066684791205,
-    "relative_residual": 1.746953272084896e-16,
+    "recharge_m3_s": 1653405.4675872272,
+    "discharge_m3_s": 1653405.4675876629,
+    "seepage_m3_s": 98536.50153499194,
+    "to_ocean_m3_s": 2808.3163966711054,
+    "to_groundwater_et_m3_s": 1103741.1926932877,
+    "to_baseflow_m3_s": 448319.4569627121,
+    "relative_residual": 2.6347205378006173e-13,
     "tolerance": 1e-10,
     "passes": true
   },
@@ -36,7 +77,7 @@
   "convergence": {
     "criterion_residual": 1e-12,
     "criterion_flip_fraction": 0.0,
-    "final_residual": 2.543118751954883e-18,
+    "final_residual": 4.140799673949059e-13,
     "criterion_note": "the water balance residual on free cells over total land recharge, and a still active set. Not the head step: a bar on the step can be met by a shrinking step rather than by convergence",
     "trace_columns": [
       "pass",
@@ -45,182 +86,285 @@
       "residual",
       "infeasible_pinned_cells"
     ],
-    "seepage_clipped_m3_s": -0.0,
+    "seepage_clipped_m3_s": 9.271664992292934e-17,
     "trace": [
       [
         0,
-        215115,
-        215115,
-        3.040341973545527e-18,
-        93150,
-        0.0021695894452226604
+        3722178,
+        427231,
+        0.10781635438768959,
+        414861,
+        0.8646090787273458
       ],
       [
         1,
-        308265,
-        93150,
-        3.3530254512957674e-18,
-        46471,
-        0.0005690353878155378
+        3715837,
+        414830,
+        0.35788921425489,
+        1079,
+        0.0008647234401226313
       ],
       [
         2,
-        354736,
-        46471,
-        3.1176726291291773e-18,
-        23318,
-        0.00015679828257693753
+        3716885,
+        1048,
+        0.13194868847334346,
+        723,
+        0.00017584564139425495
       ],
       [
         3,
-        378054,
-        23318,
-        2.763393138674681e-18,
-        11650,
-        4.0259393074381673e-05
+        3717577,
+        692,
+        0.04914176885281959,
+        246,
+        2.8285781968718423e-05
       ],
       [
         4,
-        389704,
-        11650,
-        2.625176846524051e-18,
-        5678,
-        9.305212621135386e-06
+        3717792,
+        215,
+        0.018738362463965146,
+        120,
+        1.3189873592241229e-05
       ],
       [
         5,
-        395382,
-        5678,
-        2.575019934681973e-18,
-        2616,
-        2.2316439156702217e-06
+        3717881,
+        89,
+        0.007417351446830337,
+        60,
+        3.2215743371429328e-06
       ],
       [
         6,
-        397998,
-        2616,
-        2.5352592385293563e-18,
-        1145,
-        4.823384123015265e-07
+        3717910,
+        29,
+        0.003096941894065621,
+        37,
+        1.0529772375009079e-07
       ],
       [
         7,
-        399143,
-        1145,
-        2.5492213442488865e-18,
-        480,
-        9.340147872520893e-08
+        3717916,
+        6,
+        0.0013751487705899925,
+        31,
+        7.651301393260883e-23
       ],
       [
         8,
-        399623,
-        480,
-        2.5625001121195082e-18,
-        153,
-        1.441162343355699e-08
+        3717916,
+        0,
+        0.0006408086046570267,
+        32,
+        7.66085128210135e-09
       ],
       [
         9,
-        399776,
-        153,
-        2.5414063076462378e-18,
-        64,
-        3.511294659313188e-09
+        3717917,
+        1,
+        0.0003062206341531719,
+        32,
+        2.4094589657785733e-09
       ],
       [
         10,
-        399840,
-        64,
-        2.5491921525067675e-18,
-        24,
-        1.666412337944523e-10
+        3717918,
+        1,
+        0.00014800346252760632,
+        31,
+        7.651301393260883e-23
       ],
       [
         11,
-        399864,
-        24,
-        2.543900370603909e-18,
-        10,
-        3.865671819448524e-11
+        3717918,
+        0,
+        7.10788869068027e-05,
+        31,
+        7.651301393260883e-23
       ],
       [
         12,
-        399874,
-        10,
-        2.543311386539909e-18,
-        6,
-        1.7309646291460742e-11
+        3717918,
+        0,
+        3.408554236219838e-05,
+        31,
+        7.651301393260883e-23
       ],
       [
         13,
-        399880,
-        6,
-        2.5430457650103277e-18,
-        1,
-        6.028889739054204e-12
+        3717918,
+        0,
+        1.6333732885191778e-05,
+        31,
+        7.651301393260883e-23
       ],
       [
         14,
-        399881,
-        1,
-        2.54310235681028e-18,
-        1,
-        1.0441031964670354e-13
+        3717918,
+        0,
+        7.631591334267553e-06,
+        31,
+        7.651301393260883e-23
       ],
       [
         15,
-        399882,
-        1,
-        2.543118751954883e-18,
+        3717918,
         0,
-        -0.0
+        3.465148965599432e-06,
+        31,
+        7.651301393260883e-23
       ],
       [
         16,
-        399882,
+        3717918,
         0,
-        2.543118751954883e-18,
+        1.4980115270638846e-06,
+        31,
+        7.651301393260883e-23
+      ],
+      [
+        17,
+        3717918,
         0,
-        -0.0
+        6.306293028435255e-07,
+        31,
+        7.651301393260883e-23
+      ],
+      [
+        18,
+        3717918,
+        0,
+        2.485287259769059e-07,
+        31,
+        7.651301393260883e-23
+      ],
+      [
+        19,
+        3717918,
+        0,
+        8.540811253556922e-08,
+        31,
+        7.651301393260883e-23
+      ],
+      [
+        20,
+        3717918,
+        0,
+        2.6050921168920373e-08,
+        31,
+        7.651301393260883e-23
+      ],
+      [
+        21,
+        3717918,
+        0,
+        8.044493292467539e-09,
+        31,
+        7.651301393260883e-23
+      ],
+      [
+        22,
+        3717918,
+        0,
+        1.8810968552403078e-09,
+        31,
+        7.651301393260883e-23
+      ],
+      [
+        23,
+        3717918,
+        0,
+        2.2058033768338354e-10,
+        31,
+        7.651301393260883e-23
+      ],
+      [
+        24,
+        3717918,
+        0,
+        1.5817441288398365e-11,
+        31,
+        7.651301393260883e-23
+      ],
+      [
+        25,
+        3717918,
+        0,
+        4.140799673949059e-13,
+        31,
+        7.651301393260883e-23
       ]
     ]
   },
-  "outer_iterations": 17,
-  "water_table": {
-    "median_depth_m_land": 0.0,
-    "at_surface_fraction_land": 0.6298031491686091,
-    "unassigned_land_fraction": 0.028842982556911458,
-    "aquifer_thickness_m": 100.0,
-    "transmissivity_note": "T = K D with a constant aquifer thickness, so there is no depth floor and no cell has a transmissivity that underflows"
+  "cost": {
+    "phase_seconds": {
+      "factor_solve": 214.527,
+      "assembly": 35.216,
+      "anchor": 18.278,
+      "partition": 15.071,
+      "residual": 8.058,
+      "release": 7.123,
+      "setup": 1.944,
+      "active_set": 0.23
+    },
+    "matrix_repeat": {
+      "passes_assembled": 26,
+      "pattern_repeats": 16,
+      "value_repeats": 0,
+      "blocks": 13861,
+      "largest_block_cells": 530116,
+      "block_factorisations": 259851,
+      "block_factorisations_reused": 100710
+    },
+    "host_load_average": [
+      1.3857421875,
+      2.0791015625,
+      2.82666015625
+    ],
+    "peak_resident_gb": 16.37,
+    "phase_note": "wall seconds inside solve(), by phase. `setup` is everything before the first pass; `partition` cuts the free set into the blocks GW-17's fixed heads leave it in; `assembly` builds the matrix; `factor_solve` is the per-block factorisation and back-substitution; `release` and `residual` are the two water balances per pass; `transmissivity` is the unconfined form's reassembly of T from the head and is absent from a confined run. The load average is this host's at the moment the report was written"
   },
-  "git_commit": "9a18f918f2019458433cf405dd57ba2f7e0f94b5",
+  "outer_iterations": 26,
+  "water_table": {
+    "median_depth_m_land": 5.52871000230175,
+    "at_surface_fraction_land": 0.14185724595562857,
+    "unassigned_land_fraction": 0.014012879522224984,
+    "aquifer_thickness": {
+      "source": "constant",
+      "constant_m": 100.0
+    },
+    "saturated_column_drained": {
+      "50": 0.055287100023017496,
+      "75": 0.4347484067088552,
+      "95": 1.0,
+      "99": 1.0
+    },
+    "unconfined": false,
+    "at_transmissivity_floor": 0,
+    "transmissivity_note": "T = K D: the transmissivity does not depend on the head, so there is no depth floor and no cell has a transmissivity that underflows"
+  },
+  "git_commit": "357fb84a52f6518ba653e43c4ee13d8d20021f19",
   "basin_exchange": {
     "what_this_is": "a measurement, not a change: Qg is reported per basin and is NOT wired into carve_verdict.py",
     "both_arms_use_mesh_resolved_catchment_depth": true,
     "why": "the surface arm is recomputed on the mesh rather than taken from the coupling matrix, so the only difference between the two arms is the groundwater term",
-    "basins_scored": 3621,
-    "total_abs_exchange_m3_s": 474.23462661436463,
-    "total_recharge_m3_s": 916768.4443922429,
-    "exchange_over_recharge": 0.0005172894306247101,
-    "basins_gaining": 1836,
-    "basins_losing": 1496,
-    "basins_shifted_over_10_percent": 587,
-    "median_abs_fractional_shift": 0.000731840704224366,
+    "basins_scored": 4462,
+    "total_abs_exchange_m3_s": 35749.14430634587,
+    "total_recharge_m3_s": 135948.33189315657,
+    "exchange_over_recharge": 0.2629612574756824,
+    "basins_gaining": 2718,
+    "basins_losing": 1667,
+    "basins_shifted_over_10_percent": 2312,
+    "median_abs_fractional_shift": 0.11882855159552774,
     "carve_verdicts": {
       "criterion": "carve_verdict.py's own: overflow when the aridity index is at or below basins.nc's critical_aridity_index",
-      "would_carve_surface_only": 1798,
-      "would_carve_with_groundwater": 1881,
-      "flipped": 83,
-      "flipped_to_carve": 83,
-      "flipped_to_hold": 0
+      "would_carve_surface_only": 310,
+      "would_carve_with_groundwater": 292,
+      "flipped": 22,
+      "flipped_to_carve": 2,
+      "flipped_to_hold": 20
     }
-  },
-  "uniqueness": {
-    "criterion_relative_head": 1e-09,
-    "max_absolute_head_difference_m": 0.0,
-    "relative_head_difference": 0.0,
-    "alternate_converged": true,
-    "alternate_passes": 19,
-    "passes": true
   }
 }
