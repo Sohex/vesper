@@ -1,0 +1,374 @@
+{
+  "source_build": "canonical-10m-carve2",
+  "terrain_hash": "f496ae9fd749da592cd2f0d588f44819fcee488922e249b09b91f9310ddfc3ec",
+  "forcing": "exoplasim/analysis/climatology/bootstrap_regular_climatology.nc",
+  "climatology_stage": "bootstrap",
+  "forcing_sha256": "13ddb89058fe9901588f73482a3b79a726cbecf758d7dd98762cd19a3b417602",
+  "config_sha256": "05f4423825925f52ec582604267971bf9cd8d1f87d0c28e1825b64776d13ad73",
+  "sigma": 0.0,
+  "operator_noise": 0.0,
+  "noise_seed": 0,
+  "unassigned_policy": "exclude",
+  "evaporation_interval": {
+    "used": "the bin mean of the per-bin Penman",
+    "other_end": "one Penman evaluation on annual-mean air",
+    "why_the_bin_mean_is_used": "the sink is linear in ET_max and nonlinear in the depth, and a steady-state solve holds the depth fixed through the year, so the annual mean of ET_max is the only input the solver can take. The evaporating body is the ground, whose seasonal heat storage is a ground heat flux of a few W/m2 against a net radiation cycle an order larger, so the no-storage end of cv._INTERVAL_BRACKET is the near one rather than a bound",
+    "et_max_land_median_mm_per_year_bin_mean": 481.6571020230013,
+    "et_max_land_median_mm_per_year_annual": 416.45640619448506,
+    "capacity_ratio_bin_over_annual": 1.2351281032837838,
+    "ratio_percentiles": {
+      "5": 0.9969726076481707,
+      "25": 1.0119216814680363,
+      "50": 1.1532309764214168,
+      "75": 2.462253688344087,
+      "95": 10.547668086727175
+    },
+    "land_fraction_bin_below_annual": 0.06392934286638743,
+    "regions_scored": 2478674,
+    "regions_unpinned_by_the_bin_mean": 283014,
+    "regions_unpinned_share_of_recharging_land": 0.09345000688458042,
+    "unpinned_note": "the local balance cannot take the cell's recharge under the annual evaluation and can under the bin mean, so the table leaves the surface. That moves at_surface and the seepage a pinned cell returns, which is a different kind of change from a depth shift",
+    "sign_is_not_one_signed": "Penman is not convex in temperature alone: the Delta/(Delta+gamma) energy weighting saturates and the aerodynamic term is a product of wind with a deficit, so the curvature of the composite changes sign. The bin mean falls BELOW the annual evaluation on the warm cells with the smallest seasonal swing",
+    "depth_shift_m_at_lambda": {
+      "0.5": {
+        "median": 0.07128377384778031,
+        "p95": 1.177952400528461
+      },
+      "1.0": {
+        "median": 0.14256754769556063,
+        "p95": 2.355904801056922
+      },
+      "2.0": {
+        "median": 0.28513509539112125,
+        "p95": 4.711809602113844
+      }
+    },
+    "depth_shift_note": "d = lambda ln(ET_max A / supply) in the local-sink regime, so the shift is lambda ln f exactly. Read it against the lambda bracket in groundwater.yaml, which multiplies the same depth by four"
+  },
+  "gravity_m_s2": 12.81,
+  "conductivity_vs_earth": 1.3062564688247262,
+  "geometry": {
+    "faces": 30000009,
+    "voronoi_area_over_sphere": 1.0,
+    "export_cell_area_over_sphere": 1.0006854371073761,
+    "note": "flux uses the Voronoi area its own faces bound; water volumes use the export's cell_area so the reduction identity against surface_water.py is exact"
+  },
+  "laplace_beltrami": {
+    "criterion": 0.1,
+    "relative_rms": {
+      "1": 0.07723551909067441,
+      "2": 0.13145330677633235,
+      "3": 0.1378566312863166,
+      "4": 0.138711308617855
+    }
+  },
+  "closure": {
+    "recharge_m3_s": 1653405.4675872272,
+    "discharge_m3_s": 1653405.4675873523,
+    "seepage_m3_s": 104753.63528395022,
+    "to_ocean_m3_s": 7059.264142354717,
+    "to_groundwater_et_m3_s": 1079084.0548630408,
+    "to_baseflow_m3_s": 462508.51329800655,
+    "relative_residual": 7.561971826824861e-14,
+    "tolerance": 1e-10,
+    "passes": true
+  },
+  "converged": true,
+  "convergence": {
+    "criterion_residual": 1e-12,
+    "criterion_flip_fraction": 0.0,
+    "final_residual": 1.5483282495987015e-13,
+    "criterion_note": "the water balance residual on free cells over total land recharge, and a still active set. Not the head step: a bar on the step can be met by a shrinking step rather than by convergence",
+    "trace_columns": [
+      "pass",
+      "free_cells",
+      "cells_flipped",
+      "residual",
+      "infeasible_pinned_cells"
+    ],
+    "seepage_clipped_m3_s": 9.271664992292934e-17,
+    "trace": [
+      [
+        0,
+        3727639,
+        466604,
+        0.24193976949918555,
+        429778,
+        0.8726788954278825
+      ],
+      [
+        1,
+        3702303,
+        429747,
+        0.3955710763782595,
+        9377,
+        0.021350941165200105
+      ],
+      [
+        2,
+        3711649,
+        9346,
+        0.16189273298186227,
+        3315,
+        0.0020213208412160257
+      ],
+      [
+        3,
+        3714933,
+        3284,
+        0.06589766693403325,
+        1847,
+        0.001478988778938835
+      ],
+      [
+        4,
+        3716749,
+        1816,
+        0.02680074511143498,
+        1305,
+        0.0008918920104971617
+      ],
+      [
+        5,
+        3718023,
+        1274,
+        0.01182808565091249,
+        480,
+        0.00016398339582735118
+      ],
+      [
+        6,
+        3718472,
+        449,
+        0.005270882379491211,
+        241,
+        6.709071786301902e-05
+      ],
+      [
+        7,
+        3718682,
+        210,
+        0.0024071053481149254,
+        120,
+        3.106746722431796e-05
+      ],
+      [
+        8,
+        3718771,
+        89,
+        0.0011156898422012343,
+        56,
+        5.939264018131617e-06
+      ],
+      [
+        9,
+        3718796,
+        25,
+        0.0005213302060910952,
+        41,
+        2.107997513898506e-06
+      ],
+      [
+        10,
+        3718806,
+        10,
+        0.0002478674011954212,
+        33,
+        2.3955257046732587e-07
+      ],
+      [
+        11,
+        3718808,
+        2,
+        0.00011654504191043487,
+        33,
+        1.4153444422702968e-07
+      ],
+      [
+        12,
+        3718810,
+        2,
+        5.426502198628874e-05,
+        31,
+        7.651301393260883e-23
+      ],
+      [
+        13,
+        3718810,
+        0,
+        2.4415829835010914e-05,
+        31,
+        7.651301393260883e-23
+      ],
+      [
+        14,
+        3718810,
+        0,
+        1.0871995972868557e-05,
+        31,
+        7.651301393260883e-23
+      ],
+      [
+        15,
+        3718810,
+        0,
+        4.74735050758646e-06,
+        31,
+        7.651301393260883e-23
+      ],
+      [
+        16,
+        3718810,
+        0,
+        1.9096757954891836e-06,
+        31,
+        7.651301393260883e-23
+      ],
+      [
+        17,
+        3718810,
+        0,
+        7.53756950077788e-07,
+        31,
+        7.651301393260883e-23
+      ],
+      [
+        18,
+        3718810,
+        0,
+        2.6075421332261546e-07,
+        31,
+        7.651301393260883e-23
+      ],
+      [
+        19,
+        3718810,
+        0,
+        8.793282503748997e-08,
+        31,
+        7.651301393260883e-23
+      ],
+      [
+        20,
+        3718810,
+        0,
+        2.653238754806517e-08,
+        31,
+        7.651301393260883e-23
+      ],
+      [
+        21,
+        3718810,
+        0,
+        7.62434900199601e-09,
+        31,
+        7.651301393260883e-23
+      ],
+      [
+        22,
+        3718810,
+        0,
+        1.3174823931348557e-09,
+        31,
+        7.651301393260883e-23
+      ],
+      [
+        23,
+        3718810,
+        0,
+        1.6106831809676952e-10,
+        31,
+        7.651301393260883e-23
+      ],
+      [
+        24,
+        3718810,
+        0,
+        8.963421267326117e-12,
+        31,
+        7.651301393260883e-23
+      ],
+      [
+        25,
+        3718810,
+        0,
+        1.5483282495987015e-13,
+        31,
+        7.651301393260883e-23
+      ]
+    ]
+  },
+  "cost": {
+    "phase_seconds": {
+      "factor_solve": 216.722,
+      "assembly": 35.535,
+      "anchor": 18.621,
+      "partition": 15.251,
+      "residual": 8.11,
+      "release": 7.171,
+      "setup": 1.935,
+      "active_set": 0.23
+    },
+    "matrix_repeat": {
+      "passes_assembled": 26,
+      "pattern_repeats": 13,
+      "value_repeats": 0,
+      "blocks": 14975,
+      "largest_block_cells": 527403,
+      "block_factorisations": 296145,
+      "block_factorisations_reused": 95344
+    },
+    "host_load_average": [
+      2.6865234375,
+      2.00439453125,
+      2.484375
+    ],
+    "peak_resident_gb": 16.33,
+    "phase_note": "wall seconds inside solve(), by phase. `setup` is everything before the first pass; `partition` cuts the free set into the blocks GW-17's fixed heads leave it in; `assembly` builds the matrix; `factor_solve` is the per-block factorisation and back-substitution; `release` and `residual` are the two water balances per pass; `transmissivity` is the unconfined form's reassembly of T from the head and is absent from a confined run. The load average is this host's at the moment the report was written"
+  },
+  "outer_iterations": 26,
+  "water_table": {
+    "median_depth_m_land": 5.819188467305657,
+    "at_surface_fraction_land": 0.14166342476272498,
+    "unassigned_land_fraction": 0.014012879522224984,
+    "aquifer_thickness": {
+      "source": "cover_thickness",
+      "floor_m": 100.0,
+      "at_floor_land_fraction": 0.42869066507235837,
+      "land_median_m": 332.40586519241333,
+      "land_p95_m": 1285.5329036712637,
+      "land_max_m": 2953.1006813049316
+    },
+    "saturated_column_drained": {
+      "50": 0.01819607710202531,
+      "75": 0.15041545658361824,
+      "95": 1.0,
+      "99": 1.0
+    },
+    "unconfined": false,
+    "at_transmissivity_floor": 0,
+    "transmissivity_note": "T = K D: the transmissivity does not depend on the head, so there is no depth floor and no cell has a transmissivity that underflows"
+  },
+  "git_commit": "357fb84a52f6518ba653e43c4ee13d8d20021f19",
+  "basin_exchange": {
+    "what_this_is": "a measurement, not a change: Qg is reported per basin and is NOT wired into carve_verdict.py",
+    "both_arms_use_mesh_resolved_catchment_depth": true,
+    "why": "the surface arm is recomputed on the mesh rather than taken from the coupling matrix, so the only difference between the two arms is the groundwater term",
+    "basins_scored": 4462,
+    "total_abs_exchange_m3_s": 36673.27752059882,
+    "total_recharge_m3_s": 135948.33189315657,
+    "exchange_over_recharge": 0.26975893716313337,
+    "basins_gaining": 2712,
+    "basins_losing": 1671,
+    "basins_shifted_over_10_percent": 2544,
+    "median_abs_fractional_shift": 0.16871971544377506,
+    "carve_verdicts": {
+      "criterion": "carve_verdict.py's own: overflow when the aridity index is at or below basins.nc's critical_aridity_index",
+      "would_carve_surface_only": 310,
+      "would_carve_with_groundwater": 289,
+      "flipped": 25,
+      "flipped_to_carve": 2,
+      "flipped_to_hold": 23
+    }
+  }
+}
