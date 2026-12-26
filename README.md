@@ -90,3 +90,9 @@ in `world_state.json`.
 
 The solver is built and takes runoff and evaporation as arguments; the terrain
 still needs carving upstream once the verdict exists.
+
+## License
+
+The project's code and configuration are GPL-3.0-or-later; the documentation,
+notes, maps and generated world data are CC BY-SA 4.0. The vendored models and
+third-party data keep their own terms. `LICENSING.md` has the boundaries.

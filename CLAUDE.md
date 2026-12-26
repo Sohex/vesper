@@ -25,6 +25,7 @@ invariant is misfiled by its shape alone, wherever it came from.
 | `docs/src/practice/failure-modes.md` | how this project goes wrong, by class |
 | `docs/src/reference/builds.md` | builds, identity, the registry, and the durable set |
 | `docs/src/reference/vendored-upstreams.md` | the four subtrees: what each fork carries, how to pull upstream, the branch conventions |
+| `LICENSING.md` | which license covers what: code, world and writing, vendored trees, third-party data |
 | `docs/src/reference/design-intent.md` | the standing decisions that shape the world |
 | `docs/src/reference/environment.md` | install commands, host packages, the model facts to know before touching it, and the command-line tools for reading an artifact, with the three traps that come of their assuming Earth |
 | `docs/src/reference/no-time-axis.md` | Orogen has no time axis. Read before asking any component for a duration, an age, or a rate |
