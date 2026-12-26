@@ -195,6 +195,9 @@ hydrography/data/reference/*
 # which sources have actually been read. A blanket `references/` rule used to
 # sit here and silently swallowed it.
 references/pdf/
+# Extracted paper text and page scans, under the same terms as the PDFs.
+references/*.txt
+references/*.png
 references/*.html
 references/_*
 references/*.zip

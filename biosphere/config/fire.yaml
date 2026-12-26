@@ -401,7 +401,7 @@ mainline_divergences:
         The comment's provenance is real and it terminates in a restatement.
         "LPJF" is the FORTRAN LPJ this file's own reference block cites as Sitch
         et al., and its maintained descendant carries the identical constant:
-        LPJmL's `src/soil/fire_prob.c`, vendored at `vendor/lpjml`, returns
+        LPJmL's `src/soil/fire_prob.c`, in upstream `PIK-LPJmL/LPJmL`, returns
         0.001 for any `fire_frac` below 0.001. So the pointer is not a claim
         somebody wrote down -- two independent implementations state the number
         -- but neither states an argument for it, and walking the chain is

@@ -71,11 +71,11 @@ what make the extraction reproducible.
 | `references/fates/` | FATES, the Functionally Assembled Terrestrial Ecosystem Simulator. Acquired as a blind-spot probe: DEMO has six open rows of six issued and the only demographic model consulted is the one this project runs, whose assumptions are hard to see from inside it. FATES is the modern independent implementation of the same cohort idea | `NGEET/fates` commit `5efa6fbfd173afe85d523431e75c8a6ec493b242` | Regents of the University of California through LBNL; see LICENSE.txt in the tree |
 | `references/arcsdm/` | ArcSDM, the open-source spatial data modeller for mineral prospectivity -- weights of evidence, fuzzy logic and neural approaches. Acquired as a blind-spot probe: MIN reads as one open row of six issued, which is what a finished domain and an unexamined one both look like. THE TENSION TO SURFACE: prospectivity methods are SUPERVISED, calibrated against known deposit occurrences, and this world has none to train on. Whether `minerals/` is doing something defensible without a training set, or is a plausibility field wearing a method's clothes, is not asked anywhere today | `gtkfi/ArcSDM` commit `37c39e16809663f7952505f26ba1a2a46f8ae7b0` | not stated in the tree; published by the Geological Survey of Finland. Check at point of use |
 
-**LPJmL was here and was PROMOTED to `vendor/lpjml/` on 2026-08-22**, because
-the work intended on it is fork-shaped and it is planned into the pipeline. That
-is the whole of the distinction this section rests on: what this project will
-edit and compile lives in `vendor/` as a subtree, what it only reads lives here.
-`docs/src/reference/vendored-upstreams.md` carries it now.
+**LPJmL is in neither place.** What this project will edit and compile lives in
+`vendor/` as a subtree, and what it only reads lives here. LPJmL was only read,
+and no copy is kept in this repository;
+`docs/src/reference/vendored-upstreams.md` names the upstream commit that
+citations of it resolve to.
 
 Refresh by re-fetching the tarball at the recorded revision and
 extracting over the directory. There is no working tree to pull into, which is

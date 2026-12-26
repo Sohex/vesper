@@ -1,1 +1,0 @@
-void initscan(const char *);

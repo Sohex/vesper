@@ -180,6 +180,13 @@ the source under `vendor/lpj-guess/` is what is compiled. `framework/vesper.h`
 is the exception only because it is generated from `config/planet.yaml` before
 each build and therefore ignored.
 
+The demonstration climate and soil files `data/env/tmp30_21.grd`,
+`prc30_21.grd`, `clo30_21.grd` and `soils_lpj.dat` are removed, because
+`data/env/readme_env.txt` permits their use only for evaluating LPJ-GUESS.
+Upstream's demonstration `.ins` files and CI configuration still name them.
+Nothing in this project reads them, and an upstream pull must not bring them
+back.
+
 ### There is nothing upstream to integrate
 
 The pull command above is documented so the pinned state can be reproduced, not
@@ -328,7 +335,7 @@ What went is a floor of 0.001 per simulation year on the Thonicke et al. (2001)
 burned fraction, justified in mainline by `// c.f. LPJF` and nothing else. The
 pointer is real and it terminates in a restatement: LPJmL, that lineage's
 maintained descendant, carries the identical bare constant at
-`vendor/lpjml/src/soil/fire_prob.c`. Mainline's own `commonoutput.cpp` says what
+upstream's `src/soil/fire_prob.c`. Mainline's own `commonoutput.cpp` says what
 the number is, writing `firert_gridcell += 1000.0` under
 `// Set a limit of 1000 years` below the same threshold, so 0.001 per year is a
 reporting cap on the fire return interval that had been applied to the model
@@ -573,39 +580,9 @@ are absent upstream and were never in the vendored commit.
 
 ## LPJmL
 
-LPJmL is vendored at `vendor/lpjml/`, a git subtree squashed from the `master`
-branch of `PIK-LPJmL/LPJmL` at commit `572e2b906ac2c55b2ee6661a93e4633b126254e4`.
-Pull upstream with:
-
-    git subtree pull --prefix vendor/lpjml \
-      https://github.com/PIK-LPJmL/LPJmL.git master --squash
-
-**It is a subtree and not a `references/` extraction for the usual reason**: the
-work intended on it is fork-shaped and it is planned into the pipeline. It was
-first pulled down as read-only comparison material for SPITFIRE, its
-process-based fire scheme, because FIRE has ten open rows of ten issued and the
-only scheme consulted was BLAZE, which arrived with LPJ-GUESS. That reading is
-still worth doing and is now incidental to why it is here.
-
-**It is NOT the biosphere, and it does not supersede LPJ-GUESS.** This project's
-terrestrial biosphere is the LPJ-GUESS CNP fork above, and nothing in that
-changes. LPJmL is a different model in the same LPJ family -- same lineage,
-different code base, different scope -- and having both vendored is deliberate
-rather than duplication. Read `vendor/lpj-guess/` when the question is about this
-project's biosphere; read `vendor/lpjml/` when the question is about LPJmL.
-
-**Nothing reads it yet**, exactly as with cGENIE: it is vendored source with no
-pipeline step, so `config/pipeline.yaml` has no row for it and rule 7's "what is
-now worthless" question does not reach it. When a step does consume it, that step
-and its artifact go into the pipeline graph in the same commit.
-
-**It ships its own `.gitignore`**, covering objects, the binaries `configure.sh`
-generates into `bin/`, the `Makefile.inc` that script writes, and the `output/`
-and `restart/` directories. Nested ignore files are honoured, so unlike cGENIE --
-whose own ignore file carries only `.DS_Store` -- this subtree needs no build
-rules added to the repository root.
-
-**The licence is AGPL-3.0**, which is stronger copyleft than the other three
-subtrees carry: MIT for cGENIE, MPL-2.0 for LPJ-GUESS, GPL for ExoPlaSim. That
-is not a problem for reading or for local modification, and it is worth knowing
-before any of it is copied into code that leaves this repository.
+LPJmL is not vendored here. It was read as comparison material only and never
+modified or built. Citations of `vendor/lpjml/...` in dated notes and in source
+comments resolve to `PIK-LPJmL/LPJmL` at commit
+`572e2b906ac2c55b2ee6661a93e4633b126254e4`, with the path taken relative to that
+repository's root. LPJmL is AGPL-3.0, which is worth knowing before any of it is
+copied into code that leaves this repository.

@@ -1,1 +1,0 @@
-Bool bigendian(void);

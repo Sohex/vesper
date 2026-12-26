@@ -25,3 +25,7 @@ NOTE: these files are provided in conjunction with the demonstration
 Ben Smith, 11 June 2003
 benjamin.smith@nateko.lu.se
 
+----
+
+Note, 2026-12-26: the files listed above are not redistributed in this
+repository, because of the terms stated in this readme.

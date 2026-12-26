@@ -24,7 +24,7 @@ invariant is misfiled by its shape alone, wherever it came from.
 | `docs/src/practice/conventions.md` | how documents, numbers and results are kept, argued in full |
 | `docs/src/practice/failure-modes.md` | how this project goes wrong, by class |
 | `docs/src/reference/builds.md` | builds, identity, the registry, and the durable set |
-| `docs/src/reference/vendored-upstreams.md` | the three subtrees: what each fork carries, how to pull upstream, the branch conventions |
+| `docs/src/reference/vendored-upstreams.md` | the four subtrees: what each fork carries, how to pull upstream, the branch conventions |
 | `docs/src/reference/design-intent.md` | the standing decisions that shape the world |
 | `docs/src/reference/environment.md` | install commands, host packages, the model facts to know before touching it, and the command-line tools for reading an artifact, with the three traps that come of their assuming Earth |
 | `docs/src/reference/no-time-axis.md` | Orogen has no time axis. Read before asking any component for a duration, an age, or a rate |
@@ -352,9 +352,6 @@ vendor/cgenie/         cGENIE.muffin, git subtree. The ADOPTED offline ocean (OC
                        interface and config/pipeline.yaml registers the offline
                        transport loop. Its blocked contracts refuse rather than emit
                        provisional production artifacts. See vendored-upstreams.md.
-vendor/lpjml/          LPJmL, git subtree. NOT the biosphere and NOT a replacement for
-                       lpj-guess: a different model in the same family, vendored because
-                       the intended work is fork-shaped. Nothing reads it yet.
 .venv/                 Python 3.14. Untracked, and NEVER tracked: a symlink named
                        .venv was committed once and checked out in the main repo it
                        points at itself, which destroys the environment. See Environment.

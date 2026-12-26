@@ -1,1 +1,0 @@
-Bool isabspath(const char *);
