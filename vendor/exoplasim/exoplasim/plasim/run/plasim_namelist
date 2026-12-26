@@ -1,4 +1,4 @@
- &plasim_nl
+ &plasim_nl ! Modified by the Vesper project, 2026-08-24; see git history. GPL-2.0-or-later.
  NOUTPUT     =     1
  NGUI        =     0
  N_START_YEAR=     1

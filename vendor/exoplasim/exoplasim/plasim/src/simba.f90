@@ -1,7 +1,7 @@
 ! =======================
 ! VEGETATION MODULE SIMBA              ! by Axel Kleidon & Pablo Paiewonsky
 ! =======================
-!
+! Modified by the Vesper project, 2026-08-21 to 2026-08-25; see git history. GPL-2.0-or-later.
 ! BEFORE ENABLING THIS MODULE. It is unreachable at NVEG = 0 and one namelist
 ! key away from being live, and it is Earth-fitted throughout. What follows is
 ! what a reader has to know before setting NVEG, and the two items that

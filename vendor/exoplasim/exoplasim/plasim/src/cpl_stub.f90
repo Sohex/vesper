@@ -1,7 +1,7 @@
 !     ====================================================================
 !     cpl_stub.f90 -- the LSG coupling entry points for a build that has
 !     no LSG in it.
-!
+! Modified by the Vesper project, 2026-08-24; see git history. GPL-2.0-or-later.
 !     CMakeLists.txt compiles this file and NOT cpl.f90, so plasim.x links
 !     these three and nothing else answers to the names. They are non-module
 !     externals with no explicit interface, which is why the signatures below

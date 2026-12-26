@@ -13,7 +13,7 @@
 ///
 /// \author Ben Smith, University of Lund
 /// $Date: 2019-08-08 14:32:28 +0200 (Do, 08. Aug 2019) $
-///
+/// This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not distributed with this file, You can obtain one at http://mozilla.org/MPL/2.0/.
 ///////////////////////////////////////////////////////////////////////////////////////
 
 #include "gutil.h"

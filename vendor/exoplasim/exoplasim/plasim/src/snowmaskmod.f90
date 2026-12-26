@@ -1,6 +1,6 @@
 !     ==================================================================
 !     THE CANOPY/SNOW MASK, K*
-!
+! Added by the Vesper project, 2026-08-24; see git history. GPL-2.0-or-later.
 !     How much of a snow-covered gridcell's ground the vegetation hides from
 !     the shortwave, and how bright the thing doing the hiding is.
 !

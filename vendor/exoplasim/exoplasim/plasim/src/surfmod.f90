@@ -1,6 +1,6 @@
       module surfmod
       use pumamod
-
+! Modified by the Vesper project, 2026-08-20 to 2026-08-30; see git history. GPL-2.0-or-later.
       character(len=80) :: version = '12.06.2014 by Edi'
 
       integer, parameter :: nsurdim  = 100           ! max # of variables

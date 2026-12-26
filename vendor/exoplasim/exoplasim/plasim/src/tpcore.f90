@@ -3,7 +3,7 @@
 ! for the PlanetSimulator of University Hamburg 
 ! by Hui Wan (Max Planck Institute for Meteorology, 2009).
 !=======================================================================
-!
+! Modified by the Vesper project, 2026-08-24; see git history. GPL-2.0-or-later.
 !****6***0*********0*********0*********0*********0*********0**********72
       subroutine tpcore(q,ps1,ps2,u,v,                &
                         dtoa,dtdx,                    &

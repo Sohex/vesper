@@ -3,7 +3,7 @@
 !     -----------------
 !     <utilities.f90> for the threads-instead-of-ranks build, selected by
 !     ${_utilmod} in plasim/CMakeLists.txt beside mpimod_omp.
-!
+! Added by the Vesper project, 2026-08-21; last modified 2026-08-24; see git history. GPL-2.0-or-later.
 !     Only mpgarn differs. It is a RAW gather, outside the contract mpimod
 !     owns, and it is the site the paired-decomposition survey caught for
 !     exactly that reason. The rest of this file is utilities.f90 unchanged:

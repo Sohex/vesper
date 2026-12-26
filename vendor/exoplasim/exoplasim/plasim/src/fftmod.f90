@@ -1,7 +1,7 @@
 !     =============
 !     MODULE FFTMOD
 !     =============
-
+! Modified by the Vesper project, 2026-08-21 to 2026-08-25; see git history. GPL-2.0-or-later.
       module fftmod
       parameter(NRES = 12)
       integer :: nallowed(NRES)=(/8,16,32,64,96,128,256,384,512,1024,2048,4096/)

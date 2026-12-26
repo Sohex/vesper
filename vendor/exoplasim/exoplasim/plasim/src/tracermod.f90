@@ -1,4 +1,4 @@
-!
+! Modified by the Vesper project, 2026-08-21; see git history. GPL-2.0-or-later.
 !     **********************************************************
 !     *  Parameters and subroutines for tracer transport       *
 !     **********************************************************

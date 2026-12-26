@@ -2,7 +2,7 @@
 !     shtnsmod.f90
 !     ------------
 !     The SHTns spherical harmonic transform, wrapped for this model.
-!
+! Added by the Vesper project, 2026-08-22; last modified 2026-08-24; see git history. GPL-2.0-or-later.
 !     WHY A MODULE OF ITS OWN. It is the only C interoperation in the
 !     model, and confining `iso_c_binding` and the shtns.f03 interface to
 !     one file keeps that from spreading through legmod and plasim. It

@@ -9,7 +9,7 @@ import exoplasim.filesupport
 from exoplasim.filesupport import SUPPORTED
 import scipy, scipy.integrate, scipy.interpolate
 import os, sys
-
+# Modified by the Vesper project, 2026-08-19 to 2026-09-07; see git history. GPL-2.0-or-later.
 '''
 This module is intended to be a near-replacement for the C++ burn7 utility, which in its present
 form relies on deprecated and unsupported versions of the netcdf C and C++ libraries. This utility

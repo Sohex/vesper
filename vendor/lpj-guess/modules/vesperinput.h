@@ -38,7 +38,7 @@
 /// forcing for a fixed climate; sixteen give a stellar cycle. Nothing here
 /// assumes a number, because the earlier version did assume one, and a single
 /// repeating year cannot represent a variable star at all.
-///
+/// This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not distributed with this file, You can obtain one at http://mozilla.org/MPL/2.0/.
 ///////////////////////////////////////////////////////////////////////////////////////
 
 #ifndef LPJ_GUESS_VESPERINPUT_H

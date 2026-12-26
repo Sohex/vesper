@@ -4,7 +4,7 @@
 ///
 /// \author Ben Smith (LPJ SOM dynamics, CENTURY), David Wårlind (CENTURY), Mateus Dantas (P-Cycle)
 /// $Date: 2022-09-13 10:47:57 +0200 (Tue, 13 Sep 2022) $
-///
+/// This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not distributed with this file, You can obtain one at http://mozilla.org/MPL/2.0/.
 ///////////////////////////////////////////////////////////////////////////////////////
 
 

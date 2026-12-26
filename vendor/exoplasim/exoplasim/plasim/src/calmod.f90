@@ -1,7 +1,7 @@
 !     =============
 !     MODULE CALMOD
 !     =============
-
+! Modified by the Vesper project, 2026-08-21 to 2026-08-25; see git history. GPL-2.0-or-later.
       module calmod
       implicit none
       integer :: mondays(0:12) = (/0,31,28,31,30,31,30,31,31,30,31,30,31/)

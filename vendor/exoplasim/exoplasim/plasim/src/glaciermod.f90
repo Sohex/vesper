@@ -12,7 +12,7 @@
 !	later falls below GLACELIM the clock restarts, and below 0.1 m the glacier flag is cleared.
 !	The elapsed time is carried in the restart, so the criterion does not depend on how the
 !	run was cut into segments.
-!
+! Modified by the Vesper project, 2026-08-21 to 2026-09-05; see git history. GPL-2.0-or-later.
 !	The orography is recomputed by oroini, which runs at INITIALISATION only, so the ice
 !	sheet's effect on the circulation appears at segment boundaries rather than continuously.
 !	That is the coupling this module was written for and not a defect.

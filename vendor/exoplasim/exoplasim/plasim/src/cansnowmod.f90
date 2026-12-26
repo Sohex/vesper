@@ -1,6 +1,6 @@
 !     ==================================================================
 !     THE CANOPY SNOW STORE
-!
+! Added by the Vesper project, 2026-09-05; see git history. GPL-2.0-or-later.
 !     Snow held in a vegetated gridcell's canopy: how much of the falling
 !     snow it catches, how fast it loses it again, and how much of the ground
 !     snowpack's supply therefore arrives late.

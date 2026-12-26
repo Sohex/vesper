@@ -8,7 +8,7 @@
 ///
 /// \author Joe Siltberg
 /// $Date: 2021-09-30 16:23:14 +0200 (Thu, 30 Sep 2021) $
-///
+/// This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not distributed with this file, You can obtain one at http://mozilla.org/MPL/2.0/.
 ///////////////////////////////////////////////////////////////////////////////////////
 
 #include "config.h"

@@ -159,6 +159,10 @@ pyburn reader fix, the shortwave weights for a non-solar host, the dust and
 aerosol stack, and the stellar cycle. `exoplasim/patches/README.md` says which
 are upstream pull requests and which are ours to keep.
 
+Each source file and namelist that differs from the upstream import carries a
+one-line dated change notice, as GPL section 2(a) asks, and
+`vendor/exoplasim/README.md` summarises the changes from upstream.
+
 ## LPJ-GUESS CNP
 
 The terrestrial biosphere model is vendored at `vendor/lpj-guess/` from
@@ -171,8 +175,12 @@ with:
       LPJ-GUESS-CNP_v1.0 --squash
 
 The tagged fork omits the MPL-2.0 licence files present in the LPJ-GUESS 4.1.1
-distribution. The subtree restores those files verbatim from the md5-verified
-Zenodo 8065737 tarball; an upstream pull must not delete them.
+distribution, and it strips the MPL notice from its source headers. The subtree
+restores the licence files verbatim from the md5-verified Zenodo 8065737
+tarball. The notice is restored from release 4.1.1, on one line, in every source
+file whose release copy carries it, and the project's own
+`modules/vesperinput.cpp` and `vesperinput.h` carry it too. An upstream pull must
+neither delete the licence files nor strip the notice.
 
 The subtree also carries the Vesper calendar and astronomy port and the
 `vesperinput` module directly. There is no second source copy and no patch stack:
@@ -191,11 +199,11 @@ back.
 
 The pull command above is documented so the pinned state can be reproduced, not
 because it is outstanding work. The fork is at or ahead of LPJ-GUESS 4.1.1
-everywhere, so a pull would bring back nothing but the licence headers the fork
-deliberately omits.
+everywhere, so a pull would bring back nothing that is wanted.
 
 Compared at the subtree import against the official `guess_4.1` release, 80
-files differ, and 36 of those differ only by the stripped MPL-2.0 header. The 44
+files differed, and 36 of those differed only by the MPL-2.0 header that the
+fork had stripped. The 44
 with real content differences are led by exactly the C-N-P files -- `somdynam.cpp`,
 `canexch.cpp`, `guess.cpp`, `guess.h` -- which is the fork's own phosphorus work
 rather than upstream drift; `somdynam.cpp` alone is 695 lines only in the fork
@@ -211,14 +219,15 @@ re-investigated.** Fetch the official tarball from Zenodo record 8065737
 2021-10-13; files `guess_4.1.1.tar.gz`, `.zip` and `releasenotes_4.1.1.txt`),
 compare the `$Date` header of each file under `modules/` and `framework/`
 against the vendored tree, and treat a diff that is only the licence header as
-no diff at all. What matters is whether any file's release date is NEWER than
+no diff at all, whether the header is absent upstream or laid out on one line
+here. What matters is whether any file's release date is NEWER than
 the fork's, and no file's is.
 
 ### `modules/ntransform.cpp` is stock 4.1.1 with declared divergences
 
 Know this before opening that file. As it arrived, the soil nitrogen
 transformation operator was byte-identical to `guess_4.1/modules/ntransform.cpp`
-apart from the stripped licence header, and it is ON BY DEFAULT: `global.ins`
+apart from the licence header, which the fork had stripped, and it is ON BY DEFAULT: `global.ins`
 imports `global_soiln.ins`, which sets `ifntransform 1`. The CNP fork never
 touched it. So every change this project has made there is a divergence from
 default-on behaviour in a widely used community model, not a fork quirk it
@@ -282,7 +291,7 @@ live either way. The argument for the phosphorus three is
 `modules/soil.cpp`'s `update_snow_properties` carries one more declared
 divergence, and its reference point is the release rather than the fork.
 The function arrived byte-identical to `guess_4.1/modules/soil.cpp`'s apart from
-the stripped licence header -- the CNP fork never touched it -- and it is ON BY
+the licence header, which the fork had stripped -- the CNP fork never touched it -- and it is ON BY
 DEFAULT: `data/ins/global.ins` sets `iftwolayersoil 0`, which selects the
 multilayer soil temperature scheme, and `Ksnow` becomes the conductivity of
 every active snow layer in that scheme's numerical solve whether

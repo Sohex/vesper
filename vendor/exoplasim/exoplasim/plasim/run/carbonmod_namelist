@@ -1,4 +1,4 @@
- &carbonmod_nl
+ &carbonmod_nl ! Modified by the Vesper project, 2026-08-24; see git history. GPL-2.0-or-later.
  NCARBON     =     1
  VOLCANCO2   =     1.0
  KACT        =     0.09

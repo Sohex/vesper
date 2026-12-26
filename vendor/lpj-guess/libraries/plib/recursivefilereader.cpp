@@ -1,7 +1,7 @@
 ///////////////////////////////////////////////////////////////////////////////////////
 /// \file recursivefilereader.cpp
 /// \brief Implementation of the RecursiveFileReader class
-///
+/// This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not distributed with this file, You can obtain one at http://mozilla.org/MPL/2.0/.
 /// $Date: 2011-05-04 14:13:45 +0200 (Mi, 04. Mai 2011) $
 ///////////////////////////////////////////////////////////////////////////////////////
 

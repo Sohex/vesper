@@ -1,4 +1,4 @@
-
+! Modified by the Vesper project, 2026-08-24; see git history. GPL-2.0-or-later.
 
       
       ! =================

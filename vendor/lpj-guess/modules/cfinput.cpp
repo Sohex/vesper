@@ -4,7 +4,7 @@
 ///
 /// \author Joe Siltberg
 /// $Date: 2020-03-03 16:31:01 +0100 (Tue, 03 Mar 2020) $
-///
+/// This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not distributed with this file, You can obtain one at http://mozilla.org/MPL/2.0/.
 ///////////////////////////////////////////////////////////////////////////////////////
 
 // Include N-deposition data read in as netCDF (author: Tim Anders, with adaptations by Mateus Dantas)

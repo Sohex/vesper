@@ -1,4 +1,4 @@
-!
+! Modified by the Vesper project, 2026-08-21 to 2026-09-05; see git history. GPL-2.0-or-later.
 !     ***********************
 !     * Planet Simulator 17 *
 !     ***********************

@@ -2,7 +2,7 @@ import numpy as np
 import exoplasim.filesupport
 from exoplasim.filesupport import SUPPORTED
 import os, glob
-
+# Modified by the Vesper project, 2026-08-25 to 2026-09-07; see git history. GPL-2.0-or-later.
 class _Constants:
     def __init__(self):
         '''Container for constants in SI units

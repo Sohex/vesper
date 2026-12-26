@@ -1,6 +1,6 @@
       module seamod
       use pumamod
-!
+! Modified by the Vesper project, 2026-08-21 to 2026-08-26; see git history. GPL-2.0-or-later.
 !     version identifier (date)
 !
       character(len=80) :: version = '29.07.2004 by Larry'

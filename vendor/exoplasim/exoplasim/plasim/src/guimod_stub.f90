@@ -1,6 +1,6 @@
 ! Dummy module replacement for guimod.f90
 ! Use this for environments with no X11
-
+! Modified by the Vesper project, 2026-08-24; see git history. GPL-2.0-or-later.
 subroutine guistart
 return
 end subroutine guistart

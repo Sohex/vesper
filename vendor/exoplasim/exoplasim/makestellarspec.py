@@ -2,7 +2,7 @@ import numpy as np
 import sys
 from pathlib import Path
 import argparse as ag
-
+# Modified by the Vesper project, 2026-09-07; see git history. GPL-2.0-or-later.
 
 cc = 299792458.0 #Speed of light
 

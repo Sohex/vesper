@@ -1,7 +1,7 @@
 ! =================
 ! SUBROUTINE INIGAU
 ! =================
-
+! Modified by the Vesper project, 2026-08-22; see git history. GPL-2.0-or-later.
 ! Gaussian abscissas and weights, to machine precision.
 !
 ! WHY THIS WAS REWRITTEN. The previous implementation evaluated the Legendre

@@ -1,7 +1,7 @@
 !***********************************!
 ! Earth module for Planet Simulator !
 !***********************************!
-
+! Modified by the Vesper project, 2026-08-24 to 2026-08-25; see git history. GPL-2.0-or-later.
 subroutine planet_ini
 use radmod           ! Includes pumamod
 

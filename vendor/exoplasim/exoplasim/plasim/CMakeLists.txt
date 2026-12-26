@@ -1,5 +1,5 @@
 # The PlaSim model build.
-#
+# Added by the Vesper project, 2026-08-22; last modified 2026-09-05; see git history. GPL-2.0-or-later.
 # Worldbuilding frame: this builds the Vesper project's climate model, a hard
 # fork of ExoPlaSim. Nothing here concerns the simulated planet.
 #

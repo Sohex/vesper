@@ -2,7 +2,7 @@
 ! * module legmod - direct and indirect Legendre transformation routines *
 ! * E. Kirk 20-Feb-2009 tested for T21 - T341 resolutions 32 & 64 bit    *
 ! ************************************************************************
-
+! Modified by the Vesper project, 2026-08-20 to 2026-08-24; see git history. GPL-2.0-or-later.
 module legmod
 ! ************************
 ! * Legendre Polynomials *

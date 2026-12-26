@@ -1,7 +1,7 @@
 !     =============
 !     MODULE FFTMOD
 !     =============
-
+! Modified by the Vesper project, 2026-08-24 to 2026-08-25; see git history. GPL-2.0-or-later.
 !     alternate module with factors 2, 3, 4, 5, 6, 8
 !     this is a FORTRAN-90 version of the old FFT991 package
 !     use this for resolutions not supported by the <fftmod>,

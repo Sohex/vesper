@@ -1,7 +1,7 @@
 !****6***0*********0*********0*********0*********0*********0**********72
       subroutine hilo3D(P,im,jm,km,j1,j2,Pmax,Pmin,Qmax,Qmin,bt,bd)
 !****6***0*********0*********0*********0*********0*********0**********72
- 
+! Modified by the Vesper project, 2026-08-24; see git history. GPL-2.0-or-later.
       REAL P(IM,JM,km),Pmax(IM,JM,km),Pmin(IM,JM,km),        &
            Qmax(IM,JM,km),Qmin(IM,JM,km),bt(im,jm),bd(im,jm)
  

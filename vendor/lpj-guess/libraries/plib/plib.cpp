@@ -6,7 +6,7 @@
 ///
 /// Enquiries to: Joe Siltberg, Lund University: joe.siltberg@nateko.lu.se
 /// All rights reserved, copyright retained by the author.
-///
+/// This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not distributed with this file, You can obtain one at http://mozilla.org/MPL/2.0/.
 /// \author Ben Smith, University of Lund
 /// $Date: 2013-09-03 11:06:34 +0200 (Di, 03. Sep 2013) $
 

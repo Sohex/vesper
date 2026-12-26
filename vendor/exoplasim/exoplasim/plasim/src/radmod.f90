@@ -1,5 +1,5 @@
       module radmod
-!
+! Modified by the Vesper project, 2026-08-19 to 2026-08-30; see git history. GPL-2.0-or-later.
 !     radiation module for PUMA
 !
 !**   1) make global PUMA variables available

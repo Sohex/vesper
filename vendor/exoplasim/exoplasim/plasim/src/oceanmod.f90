@@ -1,5 +1,5 @@
       module oceanmod
-
+! Modified by the Vesper project, 2026-08-20 to 2026-08-30; see git history. GPL-2.0-or-later.
       use resmod
 !
 !     version identifier (date)

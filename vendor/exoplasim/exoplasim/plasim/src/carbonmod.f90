@@ -3,7 +3,7 @@
 #define keeprecord 0
 #define outputrain 0
 #define precipweath 1
-
+! Modified by the Vesper project, 2026-08-21 to 2026-08-25; see git history. GPL-2.0-or-later.
       module carbonmod
       use pumamod
 !

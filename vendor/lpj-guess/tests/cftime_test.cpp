@@ -4,7 +4,7 @@
 ///
 /// \author Joe Siltberg
 /// $Date: 2019-11-06 17:45:44 +0100 (Wed, 06 Nov 2019) $
-///
+/// This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not distributed with this file, You can obtain one at http://mozilla.org/MPL/2.0/.
 ///////////////////////////////////////////////////////////////////////////////////////
 
 #include "catch.hpp"

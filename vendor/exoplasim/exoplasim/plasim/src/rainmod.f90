@@ -1,6 +1,6 @@
       module rainmod
       use pumamod
-!
+! Modified by the Vesper project, 2026-08-21 to 2026-08-27; see git history. GPL-2.0-or-later.
 !     EVERY TETENS EXPONENT IN THIS FILE IS CLAMPED TO +-80, and the clamp
 !     cannot change an answer. Saturation mixing ratio is
 !

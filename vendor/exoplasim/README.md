@@ -5,6 +5,18 @@ Final maintenance release for 3.x. Includes numerous quality-of-life improvement
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.2533357.svg)](https://doi.org/10.5281/zenodo.2533357)
 
+Changes from upstream
+=====================
+
+This is a modified fork of ExoPlaSim, carried by the Vesper project. Upstream is
+<https://github.com/alphaparrot/ExoPlaSim>. The changes were made from
+2026-08-18 to 2026-09-07; modified and added source files carry a dated notice,
+and the git history records each change. Components the project does not build
+were removed, among them the Sphinx documentation, the C postprocessor, the PUMA,
+SAM, CAT and LSG models, the climate report, the CAT manuals and the legacy
+build scripts, so parts of the text below describe files that are not here. The
+licence is GPL-2.0-or-later, per `exoplasim/COPYING`.
+
 EXOPLASIM
 =========
 

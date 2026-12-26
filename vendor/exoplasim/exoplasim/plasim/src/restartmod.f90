@@ -1,4 +1,4 @@
-      module restartmod
+      module restartmod ! Modified by the Vesper project, 2026-08-21 to 2026-08-25; see git history. GPL-2.0-or-later.
 !     THE RECORD LIMIT, and it is DERIVED rather than guessed. `restart_ini`
 !     stops the model when a restart file holds nresdim records, so this has to
 !     exceed the number of distinct names the model can emit -- which

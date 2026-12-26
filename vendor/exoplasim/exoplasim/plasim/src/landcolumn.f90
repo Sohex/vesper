@@ -1,7 +1,7 @@
 !     ===================
 !     MODULE LANDCOLUMN
 !     ===================
-!
+! Added by the Vesper project, 2026-08-24; last modified 2026-08-30; see git history. GPL-2.0-or-later.
 !     The land liquid-water kernels. Two schemes behind one interface, and the
 !     scalar bucket is the EXACT reduction of the layered column at one layer
 !     with an impermeable base.

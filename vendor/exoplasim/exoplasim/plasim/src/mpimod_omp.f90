@@ -6,7 +6,7 @@
 !     named as a literal in plasim/CMakeLists.txt; the distributed and
 !     serial implementations of the same contract are deleted, and so is
 !     the parmode axis that chose between them (world-38b).
-!
+! Added by the Vesper project, 2026-08-21; last modified 2026-08-25; see git history. GPL-2.0-or-later.
 !     WHY. SHTns has no distributed mode -- its parallelism is OpenMP --
 !     so a spectral transform library needs every latitude reachable in
 !     one address space. Independently of that, in one address space

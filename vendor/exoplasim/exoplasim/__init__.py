@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 #global sourcedir
 #sourcedir = None
-
+# Modified by the Vesper project, 2026-08-18 to 2026-09-07; see git history. GPL-2.0-or-later.
 import os
 import sys
 import subprocess

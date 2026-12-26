@@ -1,6 +1,6 @@
       module miscmod
       use pumamod
-!
+! Modified by the Vesper project, 2026-08-21 to 2026-08-24; see git history. GPL-2.0-or-later.
 !     version identifier
 !
       character(len=80) :: version = '03.03.2003 by Larry'
